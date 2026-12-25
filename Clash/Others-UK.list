@@ -14,8 +14,6 @@ IP-CIDR,46.68.0.0/17
 # Giffgaff
 IP-CIDR,87.194.0.0/16
 # other
-DST-PORT,4500
-SRC-PORT,4500
 DOMAIN-KEYWORD,epdg.epc.mnc030.mcc234
 DOMAIN-KEYWORD,epdg.epc.mnc033.mcc234
 DOMAIN-KEYWORD,epdg.epc.mnc020.mcc234
