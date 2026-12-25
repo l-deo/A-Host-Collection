@@ -4,6 +4,6 @@ DOMAIN-SUFFIX,argotunnel.com
 DOMAIN-SUFFIX,time.windows.com
 # tailscale
 DOMAIN-SUFFIX,ts.net
-DOMAN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.com
 # others
-DOMAN-SUFFIX,l-deo.de
+DOMAIN-SUFFIX,l-deo.de
